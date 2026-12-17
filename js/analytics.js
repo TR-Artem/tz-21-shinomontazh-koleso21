@@ -3,13 +3,7 @@
 (function () {
   'use strict';
 
-  var MEASUREMENT_ID = 'G-JJ572KR78W';
-
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { window.dataLayer.push(arguments); }
-  window.gtag = window.gtag || gtag;
-  gtag('js', new Date());
-  gtag('config', MEASUREMENT_ID);
+  /* Инициализация тега (gtag('js'), gtag('config')) — в <head> каждой страницы. */
 
   var ALLOWED_EVENTS = [
     'generate_lead', 'cta_click', 'service_view', 'tire_calc', 'storage_select',
@@ -46,7 +40,7 @@
     if (ALLOWED_EVENTS.indexOf(eventName) === -1) return;
     var data = cleanParams(params);
     if (options && options.beacon) data.transport_type = 'beacon';
-    gtag('event', eventName, data);
+    if (typeof window.gtag === 'function') window.gtag('event', eventName, data);
   }
   window.k21Track = track;
 
