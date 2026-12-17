@@ -128,7 +128,7 @@ ul { margin: 0 0 1em; padding-left: 1.25em; }
 .header-inner {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 14px;
   min-height: 76px;
   position: relative;
 }
@@ -183,11 +183,12 @@ ul { margin: 0 0 1em; padding-left: 1.25em; }
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 8px 11px;
+  padding: 8px 8px;
   border-radius: 8px;
   color: var(--graphite);
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 500;
+  white-space: nowrap;
   border-bottom: 3px solid transparent;
 }
 .site-nav a:hover { color: var(--red); background: var(--gray-soft); }
@@ -807,7 +808,7 @@ table.price-table { width: 100%; border-collapse: collapse; }
   .site-nav a { padding: 8px 8px; font-size: 14px; }
   .header-phone { font-size: 14px; }
 }
-@media (max-width: 920px) {
+@media (max-width: 1120px) {
   .header-inner { min-height: 68px; gap: 12px; }
   .menu-toggle { display: inline-flex; }
   .header-phone { display: none; }
