@@ -36,10 +36,9 @@
     return out;
   }
 
-  function track(eventName, params, options) {
+  function track(eventName, params) {
     if (ALLOWED_EVENTS.indexOf(eventName) === -1) return;
     var data = cleanParams(params);
-    if (options && options.beacon) data.transport_type = 'beacon';
     if (typeof window.gtag === 'function') window.gtag('event', eventName, data);
   }
   window.k21Track = track;
@@ -270,13 +269,17 @@
       var name = el.getAttribute('data-event');
       if (CLICK_EVENTS.indexOf(name) === -1) return;
       var params = dataParams(el);
-      var leavesPage = false;
-      if (el.tagName === 'A') {
+      if (el.tagName === 'A' && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && event.button === 0) {
         var href = el.getAttribute('href') || '';
         var target = el.getAttribute('target') || '';
-        leavesPage = href && href.charAt(0) !== '#' && target !== '_blank';
+        var isHttpNav = /^(https?:)?\/\//.test(href) || /\.html(?:[?#]|$)/.test(href);
+        if (isHttpNav && target !== '_blank') {
+          track(name, params);
+          try { window.dispatchEvent(new Event('pagehide')); } catch (e) { /* старый браузер */ }
+          return;
+        }
       }
-      track(name, params, { beacon: leavesPage });
+      track(name, params);
     });
   }
 
