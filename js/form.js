@@ -394,6 +394,7 @@
         consent: true
       };
       var endpoint = window.K21_LEADS_ENDPOINT || DEFAULT_ENDPOINT;
+      getTrack()('form_submit', { form_id: 'lead-form' });
       setSubmitting(true);
 
       fetch(endpoint, {

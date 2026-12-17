@@ -8,7 +8,7 @@
   var ALLOWED_EVENTS = [
     'generate_lead', 'cta_click', 'service_view', 'tire_calc', 'storage_select',
     'slot_select', 'tread_check', 'promo_copy', 'contact_click', 'messenger_click',
-    'social_click', 'form_error', 'map_open', 'faq_open'
+    'social_click', 'form_error', 'map_open', 'faq_open', 'form_submit'
   ];
   var CLICK_EVENTS = [
     'cta_click', 'service_view', 'storage_select', 'promo_copy',

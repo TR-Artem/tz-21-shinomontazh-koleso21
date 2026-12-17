@@ -37,6 +37,9 @@ function doPost(e) {
         return json_({ ok: false, error: 'duplicate_request_id' });
       }
       sheet.appendRow(check.row);
+      /* Телефон храним как текст, чтобы знак «+» не превращался в формулу/число. */
+      var phoneRow = sheet.getLastRow();
+      sheet.getRange(phoneRow, 4).setNumberFormat('@').setValue(String(check.row[3]));
       return json_({
         ok: true,
         request_id: check.row[0],
