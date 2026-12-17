@@ -5,7 +5,7 @@
  *
  * Пароли и ключи в коде не хранятся; идентификатор таблицы указан ниже.
  */
-var SHEET_ID = 'REPLACE_WITH_SPREADSHEET_ID';
+var SHEET_ID = '12siFvnawMS2MqMbbiRX3APw8syveHvH1baGr2FEY_-0';
 var SHEET_NAME = 'leads';
 var HEADERS = [
   'request_id', 'created_at', 'name', 'phone', 'email', 'car_type', 'rim_size', 'slot',

@@ -4,7 +4,7 @@
   'use strict';
 
   /* Адрес веб-приложения Apps Script подставляется после публикации (раздел 6 ТЗ). */
-  var DEFAULT_ENDPOINT = 'https://script.google.com/macros/s/REPLACE_WITH_DEPLOYMENT_ID/exec';
+  var DEFAULT_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzxvCsQmohXV0fIVfahbVlLWUk_IMKLE7aFp1LCBDZeQMQ1tr2pGthiq-hru5RxEB6i/exec';
 
   var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'];
   var UTM_DEFAULTS = { utm_source: 'direct', utm_medium: 'none', utm_campaign: 'not_set', utm_content: 'not_set' };
