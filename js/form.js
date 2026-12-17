@@ -329,10 +329,8 @@
           parts.push('Выбрано: <strong>' + RIM_LABELS[rimNow] + ', ' + CAR_LABELS[carNow].toLowerCase() + '</strong>.');
         }
       }
-      if (storageChoice && storageChoice.label) {
-        var calcWithStorage = calc && calc.storage ? calc.storage : false;
-        if (!calcWithStorage) parts.push('Хранение: <strong>' + storageChoice.label + '</strong>.');
-        else parts.push('Хранение: <strong>' + storageChoice.label + '</strong>.');
+      if (storageChoice && storageChoice.label && !(calc && calc.storage && calc.rim_size === rimNow && calc.car_type === carNow)) {
+        parts.push('Хранение: <strong>' + storageChoice.label + '</strong>.');
       }
       if (parts.length) {
         summaryEl.innerHTML = parts.join('<br>');

@@ -132,21 +132,20 @@
             breakdownEl.appendChild(li);
           });
         }
-        var selected = {
-          rim_size: rimSel.value,
-          rim_label: rim.label,
-          car_type: carSel.value,
-          car_label: car.label,
-          storage: withStorage,
-          storage_price: storagePrice,
-          tires_total: tiresTotal,
-          total: total
-        };
-        storageSet('k21_calc', selected);
         if (ctaEl) {
           ctaEl.href = 'contacts.html?rim_size=' + encodeURIComponent(rimSel.value) + '&car_type=' + encodeURIComponent(carSel.value) + (withStorage ? '&storage=1' : '');
         }
         if (emitEvent) {
+          storageSet('k21_calc', {
+            rim_size: rimSel.value,
+            rim_label: rim.label,
+            car_type: carSel.value,
+            car_label: car.label,
+            storage: withStorage,
+            storage_price: storagePrice,
+            tires_total: tiresTotal,
+            total: total
+          });
           track('tire_calc', {
             rim_size: rimSel.value,
             car_type: carSel.value,
