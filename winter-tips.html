@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Когда переобуваться: правило +7 °C и проверка протектора — КОЛЕСО 21</title>
+  <meta name="description" content="Когда менять летние шины на зимние: правило +7 °C, проверка глубины протектора (минимум 4 мм) и промокод WINTER10 от шиномонтажа «КОЛЕСО 21».">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="КОЛЕСО 21">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Когда переобуваться: правило +7 °C и проверка протектора — КОЛЕСО 21">
+  <meta property="og:description" content="Когда менять летние шины на зимние: правило +7 °C, проверка глубины протектора (минимум 4 мм) и промокод WINTER10 от шиномонтажа «КОЛЕСО 21».">
+  <meta property="og:url" content="https://tz-21-shinomontazh-koleso21.vercel.app/winter-tips.html">
+  <meta property="og:image" content="https://tz-21-shinomontazh-koleso21.vercel.app/img/og-winter.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="theme-color" content="#1F2226">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script src="js/analytics.js" defer></script>
+  <script src="js/form.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="КОЛЕСО 21 — на главную">
+      <span class="logo-mark" aria-hidden="true">21</span>
+      <span class="logo-text">КОЛЕСО 21<small>шиномонтаж · хранение шин · автосервис</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="tires.html">Шиномонтаж</a>
+        <a href="storage.html">Хранение шин</a>
+        <a href="services.html">Автосервис</a>
+        <a href="winter-tips.html" aria-current="page">Когда переобуваться</a>
+        <a href="contacts.html">Запись и контакты</a>
+        <a class="nav-phone" href="tel:+79001212121" data-event="contact_click" data-contact-type="phone">+7 (900) 121-21-21</a>
+    </nav>
+    <a class="header-phone" href="tel:+79001212121" data-event="contact_click" data-contact-type="phone">+7 (900) 121-21-21</a>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Главная</a> / Когда переобуваться</div>
+      <h1>Когда переобуваться</h1>
+      <p>Правило +7 °C, проверка глубины протектора и промокод WINTER10. Эта страница открывается по ссылке из автоответа в Instagram.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="two-col">
+        <div class="panel">
+          <span class="rule-badge">+7 °C <small>ориентир для сезонной замены</small></span>
+          <h2>Правило +7 °C</h2>
+          <p>Когда среднесуточная температура опускается до +7 °C, летним шинам пора на сезонную замену. Запишитесь на удобное время заранее: в сезон переобувки «КОЛЕСО 21» работает ежедневно с 08:00 до 22:00, запись идёт по слотам 60 минут на каждый из 4 постов.</p>
+          <p>Шиномонтаж комплекта из 4 колёс с балансировкой занимает 30–50 минут. Цены — за комплект: R13–R15 — 1 600 ₽, R16–R17 — 2 200 ₽, R18–R19 — 2 900 ₽, R20 и больше — 3 600 ₽.</p>
+          <a class="btn btn-outline" href="tires.html">Цены на шиномонтаж</a>
+        </div>
+
+        <div class="panel">
+          <h2>Проверка протектора</h2>
+          <p>Для зимних шин минимальная остаточная глубина протектора — 4 мм. Введите глубину в миллиметрах, чтобы узнать результат.</p>
+          <form class="tread-form" data-tread-checker novalidate>
+            <div class="form-field">
+              <label for="tread-input">Глубина протектора, мм</label>
+              <input type="number" id="tread-input" name="tread_mm" inputmode="decimal" min="0" max="20" step="0.1" placeholder="например, 3,5" data-tread-input>
+            </div>
+            <button type="submit" class="btn btn-primary">Проверить</button>
+          </form>
+          <div class="tread-result" data-tread-result role="status" aria-live="polite" hidden></div>
+          <p class="form-privacy-note">Например: при глубине 3,5 мм для зимних шин выводится «Шины пора менять».</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="two-col">
+        <div class="panel">
+          <span class="eyebrow">Промокод</span>
+          <h2>Промокод WINTER10</h2>
+          <p>Скопируйте промокод и назовите его администратору при записи на зимнюю переобувку.</p>
+          <div class="promo-box">
+            <span class="promo-code" id="promo-code">WINTER10</span>
+            <button type="button" class="btn btn-secondary" data-event="promo_copy" data-promo-code="WINTER10">Скопировать промокод</button>
+            <p class="promo-status" data-promo-status role="status"></p>
+          </div>
+        </div>
+
+        <div class="panel panel-dark">
+          <span class="eyebrow">Запись</span>
+          <h2>Переобуться без очереди</h2>
+          <p>Выберите дату и свободное время на странице записи. Слоты — по 60 минут на каждый из 4 постов, запись открыта на 14 дней вперёд.</p>
+          <a class="btn btn-primary" href="contacts.html" data-event="cta_click" data-button-name="winter_tips_booking" data-page-section="winter_tips">Записаться на шиномонтаж</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" aria-label="КОЛЕСО 21 — на главную">
+          <span class="logo-mark" aria-hidden="true">21</span>
+          <span class="logo-text">КОЛЕСО 21<small>шиномонтаж · хранение шин · автосервис</small></span>
+        </a>
+        <p>Шиномонтаж, сезонное хранение шин и автосервис на въезде в Новоозёрск. Работаем с 2019 года: 4 поста шиномонтажа, 2 поста автосервиса и склад на 1 800 комплектов.</p>
+        <div class="social-links" aria-label="Соцсети">
+            <a class="social-link" href="https://instagram.com/koleso21" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" data-event="social_click" data-network="instagram" data-page-section="footer">IG</a>
+            <a class="social-link" href="https://vk.com/koleso21" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте" data-event="social_click" data-network="vk" data-page-section="footer">VK</a>
+            <a class="social-link" href="https://t.me/koleso21" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram" data-event="social_click" data-network="telegram" data-page-section="footer">TG</a>
+            <a class="social-link" href="https://youtube.com/@koleso21" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube" data-event="social_click" data-network="youtube" data-page-section="footer">YT</a>
+        </div>
+      </div>
+      <div>
+        <h3>Страницы</h3>
+        <div class="footer-links">
+          <a href="index.html">Главная</a>
+          <a href="tires.html">Шиномонтаж</a>
+          <a href="storage.html">Хранение шин</a>
+          <a href="services.html">Автосервис</a>
+          <a href="winter-tips.html">Когда переобуваться</a>
+          <a href="contacts.html">Запись и контакты</a>
+          <a href="privacy.html">Политика конфиденциальности</a>
+        </div>
+      </div>
+      <div class="footer-contacts">
+        <h3>Контакты</h3>
+        <p>614 165, г. Новоозёрск,<br>Объездное шоссе, д. 21</p>
+        <p><a href="tel:+79001212121" data-event="contact_click" data-contact-type="phone">+7 (900) 121-21-21</a></p>
+        <p><a href="mailto:zapis@koleso21.example" data-event="contact_click" data-contact-type="email">zapis@koleso21.example</a></p>
+        <p>В сезон: ежедневно 08:00–22:00<br>Вне сезона: 09:00–20:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ООО «Колесо Двадцать Один» · «КОЛЕСО 21»</span>
+      <span><a href="privacy.html">Политика конфиденциальности</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

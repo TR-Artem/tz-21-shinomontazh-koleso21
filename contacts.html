@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запись и контакты — КОЛЕСО 21</title>
+  <meta name="description" content="Онлайн-запись в шиномонтаж «КОЛЕСО 21»: выберите дату и время на 14 дней вперёд, оставьте заявку. Телефон +7 (900) 121-21-21, Telegram, WhatsApp, схема проезда.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="КОЛЕСО 21">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Запись и контакты — КОЛЕСО 21">
+  <meta property="og:description" content="Онлайн-запись в шиномонтаж «КОЛЕСО 21»: выберите дату и время на 14 дней вперёд, оставьте заявку. Телефон +7 (900) 121-21-21, Telegram, WhatsApp, схема проезда.">
+  <meta property="og:url" content="https://tz-21-shinomontazh-koleso21.vercel.app/contacts.html">
+  <meta property="og:image" content="https://tz-21-shinomontazh-koleso21.vercel.app/img/og-contacts.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="theme-color" content="#1F2226">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script src="js/analytics.js" defer></script>
+  <script src="js/form.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="КОЛЕСО 21 — на главную">
+      <span class="logo-mark" aria-hidden="true">21</span>
+      <span class="logo-text">КОЛЕСО 21<small>шиномонтаж · хранение шин · автосервис</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="tires.html">Шиномонтаж</a>
+        <a href="storage.html">Хранение шин</a>
+        <a href="services.html">Автосервис</a>
+        <a href="winter-tips.html">Когда переобуваться</a>
+        <a href="contacts.html" aria-current="page">Запись и контакты</a>
+        <a class="nav-phone" href="tel:+79001212121" data-event="contact_click" data-contact-type="phone">+7 (900) 121-21-21</a>
+    </nav>
+    <a class="header-phone" href="tel:+79001212121" data-event="contact_click" data-contact-type="phone">+7 (900) 121-21-21</a>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Главная</a> / Запись и контакты</div>
+      <h1>Запись и контакты</h1>
+      <p>Выберите дату и свободное время, укажите тип автомобиля и диаметр колёс. Запись на 14 дней вперёд, слоты по 60 минут на каждый из 4 постов.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <form id="lead-form" class="contacts-grid" novalidate>
+        <div class="booking-panel">
+          <h2>Выберите дату и время</h2>
+          <p class="booking-hint">Свободные слоты с 08:00 до 21:00. На каждый слот — 4 поста: если все заняты, время неактивно.</p>
+          <div class="date-tabs" data-slot-dates role="group" aria-label="Дата записи"></div>
+          <div class="slot-grid" data-slot-times role="group" aria-label="Время записи"></div>
+          <p class="slot-chosen" data-slot-chosen role="status"></p>
+          <p class="slot-note">Занятость постов указана в каждом слоте. Запись на 14 дней вперёд, слоты по 60 минут.</p>
+          <input type="hidden" name="slot" value="" data-slot-hidden>
+          <div class="form-field" data-field="slot" style="margin-top:10px">
+            <p class="field-error" data-error-for="slot" hidden></p>
+          </div>
+        </div>
+
+        <div class="booking-panel">
+          <h2>Форма записи</h2>
+          <p class="booking-hint">Поля со звёздочкой обязательны. После отправки вы попадёте на страницу с номером записи.</p>
+          <div class="calc-summary" data-calc-summary hidden></div>
+          <p class="form-error-general" data-form-error role="alert" hidden></p>
+          <div class="form-grid">
+            <div class="form-field full" data-field="name">
+              <label for="lead-name">Имя *</label>
+              <input type="text" id="lead-name" name="name" autocomplete="name" minlength="2" maxlength="60" required aria-describedby="err-name">
+              <p class="field-error" id="err-name" data-error-for="name" hidden></p>
+            </div>
+            <div class="form-field full" data-field="phone">
+              <label for="lead-phone">Телефон *</label>
+              <input type="tel" id="lead-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (900) 123-45-67" maxlength="20" required aria-describedby="err-phone">
+              <p class="field-error" id="err-phone" data-error-for="phone" hidden></p>
+            </div>
+            <div class="form-field full" data-field="email">
+              <label for="lead-email">E-mail (необязательно)</label>
+              <input type="email" id="lead-email" name="email" autocomplete="email" placeholder="student@example.com" maxlength="100" aria-describedby="err-email">
+              <p class="field-error" id="err-email" data-error-for="email" hidden></p>
+            </div>
+            <div class="form-field" data-field="car_type">
+              <label for="lead-car">Тип автомобиля *</label>
+              <select id="lead-car" name="car_type" required aria-describedby="err-car_type">
+                <option value="">Выберите</option>
+                <option value="car">Легковой</option>
+                <option value="crossover">Кроссовер</option>
+                <option value="suv">Внедорожник / микроавтобус</option>
+              </select>
+              <p class="field-error" id="err-car_type" data-error-for="car_type" hidden></p>
+            </div>
+            <div class="form-field" data-field="rim_size">
+              <label for="lead-rim">Диаметр колёс *</label>
+              <select id="lead-rim" name="rim_size" required aria-describedby="err-rim_size">
+                <option value="">Выберите</option>
+                <option value="r13_15">R13–R15</option>
+                <option value="r16_17">R16–R17</option>
+                <option value="r18_19">R18–R19</option>
+                <option value="r20_plus">R20 и больше</option>
+              </select>
+              <p class="field-error" id="err-rim_size" data-error-for="rim_size" hidden></p>
+            </div>
+          </div>
+
+          <div class="form-field consent-field" data-field="consent">
+            <label class="consent" for="lead-consent">
+              <input type="checkbox" id="lead-consent" name="consent" required aria-describedby="err-consent">
+              <span>Согласен(на) на обработку персональных данных в соответствии с <a href="privacy.html">политикой конфиденциальности</a> *</span>
+            </label>
+            <p class="field-error" id="err-consent" data-error-for="consent" hidden></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%" data-submit>Записаться на переобувку</button>
+          <p class="form-privacy-note">Данные используются только для записи и связи по заявке. Метки источника перехода сохраняются в скрытых полях формы.</p>
+
+          <input type="hidden" name="request_id" value="">
+          <input type="hidden" name="utm_source" value="">
+          <input type="hidden" name="utm_medium" value="">
+          <input type="hidden" name="utm_campaign" value="">
+          <input type="hidden" name="utm_content" value="">
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Контакты</span>
+        <h2>Телефон, мессенджеры и схема проезда</h2>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <ul class="contact-list">
+            <li><a href="tel:+79001212121" data-event="contact_click" data-contact-type="phone">+7 (900) 121-21-21</a><span>Позвоните, чтобы уточнить запись</span></li>
+            <li><a href="mailto:zapis@koleso21.example" data-event="contact_click" data-contact-type="email">zapis@koleso21.example</a><span>E-mail для вопросов по записи</span></li>
+            <li><strong>614 165, г. Новоозёрск, Объездное шоссе, д. 21</strong><span>4 поста шиномонтажа, 2 поста автосервиса, склад на 1 800 комплектов</span></li>
+            <li><strong>В сезон: ежедневно 08:00–22:00</strong><span>Вне сезона: 09:00–20:00</span></li>
+          </ul>
+          <p style="margin-bottom:6px"><strong>Напишите в мессенджере:</strong></p>
+          <div class="messenger-list">
+            <a class="btn btn-outline" href="https://t.me/+79001212121" target="_blank" rel="noopener" data-event="messenger_click" data-messenger="telegram">Telegram</a>
+            <a class="btn btn-outline" href="https://wa.me/79001212121" target="_blank" rel="noopener" data-event="messenger_click" data-messenger="whatsapp">WhatsApp</a>
+          </div>
+        </div>
+        <div>
+          <a class="map-card" href="https://yandex.ru/maps/?text=%D0%9D%D0%BE%D0%B2%D0%BE%D0%BE%D0%B7%D1%91%D1%80%D1%81%D0%BA%2C%20%D0%9E%D0%B1%D1%8A%D0%B5%D0%B7%D0%B4%D0%BD%D0%BE%D0%B5%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%2C%20%D0%B4.%2021" target="_blank" rel="noopener" data-event="map_open" data-map-service="yandex">
+            <img src="img/map-scheme.jpg" alt="Схема проезда к шиномонтажу «КОЛЕСО 21»: Новоозёрск, Объездное шоссе, 21" width="960" height="540" loading="lazy">
+            <div class="map-card-body">
+              <strong>Как добраться: Объездное шоссе, д. 21</strong>
+              <span>Открыть схему проезда на Яндекс Картах →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" aria-label="КОЛЕСО 21 — на главную">
+          <span class="logo-mark" aria-hidden="true">21</span>
+          <span class="logo-text">КОЛЕСО 21<small>шиномонтаж · хранение шин · автосервис</small></span>
+        </a>
+        <p>Шиномонтаж, сезонное хранение шин и автосервис на въезде в Новоозёрск. Работаем с 2019 года: 4 поста шиномонтажа, 2 поста автосервиса и склад на 1 800 комплектов.</p>
+        <div class="social-links" aria-label="Соцсети">
+            <a class="social-link" href="https://instagram.com/koleso21" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" data-event="social_click" data-network="instagram" data-page-section="footer">IG</a>
+            <a class="social-link" href="https://vk.com/koleso21" target="_blank" rel="noopener" aria-label="ВКонтакте" title="ВКонтакте" data-event="social_click" data-network="vk" data-page-section="footer">VK</a>
+            <a class="social-link" href="https://t.me/koleso21" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram" data-event="social_click" data-network="telegram" data-page-section="footer">TG</a>
+            <a class="social-link" href="https://youtube.com/@koleso21" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube" data-event="social_click" data-network="youtube" data-page-section="footer">YT</a>
+        </div>
+      </div>
+      <div>
+        <h3>Страницы</h3>
+        <div class="footer-links">
+          <a href="index.html">Главная</a>
+          <a href="tires.html">Шиномонтаж</a>
+          <a href="storage.html">Хранение шин</a>
+          <a href="services.html">Автосервис</a>
+          <a href="winter-tips.html">Когда переобуваться</a>
+          <a href="contacts.html">Запись и контакты</a>
+          <a href="privacy.html">Политика конфиденциальности</a>
+        </div>
+      </div>
+      <div class="footer-contacts">
+        <h3>Контакты</h3>
+        <p>614 165, г. Новоозёрск,<br>Объездное шоссе, д. 21</p>
+        <p><a href="tel:+79001212121" data-event="contact_click" data-contact-type="phone">+7 (900) 121-21-21</a></p>
+        <p><a href="mailto:zapis@koleso21.example" data-event="contact_click" data-contact-type="email">zapis@koleso21.example</a></p>
+        <p>В сезон: ежедневно 08:00–22:00<br>Вне сезона: 09:00–20:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ООО «Колесо Двадцать Один» · «КОЛЕСО 21»</span>
+      <span><a href="privacy.html">Политика конфиденциальности</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
