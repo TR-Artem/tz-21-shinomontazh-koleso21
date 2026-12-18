@@ -30,6 +30,7 @@ Instagram и Direct: Engagement rate ___ % и ___ %
 - ресурс GA4 «КОЛЕСО 21 — сайт» (`properties/570820026`), поток «КОЛЕСО 21 — сайт на GitHub Pages», Enhanced Measurement; 7 параметров Event scope; ключевые события `generate_lead`, `contact_click`, `messenger_click`;
 - 20 событий из таблицы 4.2 проверены в GA4 DebugView (скриншоты `screens/ga4/<event>.png`) и дополнительно перехвачены на живом сайте (HTTP 204; `screens/ga4/collect/`), см. `docs/events.md`;
 - Google Таблица «Koleso21 — Bookings», лист `leads`: <https://docs.google.com/spreadsheets/d/12siFvnawMS2MqMbbiRX3APw8syveHvH1baGr2FEY_-0/edit>;
+- ВКонтакте: сообщество создано, пост U-05 опубликован (https://vk.ru/wall-244328393_1, короткая ссылка https://clck.ru/3XiTBq), переход из публикации и заявка «Тест U-05» с метками vk/social/winter_tires_2026/post_01 проверены;
 - тестовые заявки: `Приёмка ТЗ-21/2026` (U-01: instagram/social/winter_tires_2026/bio, статус `visited`), `Тест U-05` (vk/social/winter_tires_2026/post_01, статус `no_show`), а также технические строки `Тест приёмника` и `Тест событий` (статус `new`).
 
 Не заполнено (требует 24–48 часов обработки GA4 и этапа 5 ТЗ): стандартные отчёты и исследования GA4, атрибуция, пользовательские оповещения, дашборд DataLens, воронки, путь и обратный путь, сверка числа заявок и `generate_lead` за период проверок. Ограничения: публикации в соцсетях, короткие ссылки, QR/афиша и ManyChat не выполнены из-за отсутствия доступа к учебным аккаунтам; DataLens недоступен. Отладочный режим после съёмки DebugView отключён.
