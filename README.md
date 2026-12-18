@@ -56,6 +56,9 @@ tz-21-shinomontazh-koleso21/
 │   ├── utm.csv         реестр ссылок
 │   ├── images.md       источники изображений
 │   ├── manychat.md     макет автоматизации ManyChat (раздел 7 ТЗ)
+│   ├── presentation-day03.pptx  презентация к защите дня 3 (12 слайдов, заметки)
+│   ├── presentation-day03.pdf   презентация для просмотра/печати
+│   ├── presentation-day03.md    план слайдов, текст доклада и ответы на вопросы
 │   └── report.md       аналитическая записка (шаблон темы)
 ├── screens/ga4/  screens/utm/  screens/instagram/  screens/reports/  screens/explore/  screens/datalens/  screens/lighthouse/
 └── README.md
