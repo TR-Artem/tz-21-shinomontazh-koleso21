@@ -39,7 +39,6 @@
   function track(eventName, params) {
     if (ALLOWED_EVENTS.indexOf(eventName) === -1) return;
     var data = cleanParams(params);
-    data.debug_mode = true; /* TEMP: DebugView capture */
     if (typeof window.gtag === 'function') window.gtag('event', eventName, data);
   }
   window.k21Track = track;
