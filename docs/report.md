@@ -1,5 +1,7 @@
 # ТЗ-21 · Шиномонтаж «Колесо 21»
 
+## Аналитическая записка (шаблон — заполняется на этапе 5)
+
 Период: ___ — ___  
 1. Traffic acquisition: сеансов всего ___, из Instagram ___, по кампании winter_tires_2026 ___  
 Чем User acquisition отличается от Traffic acquisition на моих данных: ___  
@@ -47,11 +49,11 @@ Instagram и Direct: Engagement rate ___ % и ___ %
 
 ![Главная страница сайта, ширина 1280 px](../screens/lighthouse/index-1280.png)
 
-*На скриншоте: главная страница сайта при ширине 1280 px — меню, первый экран «Переобувка без очереди: запись на время», кнопки «Записаться на переобувку» и «Рассчитать стоимость», цифры 4 поста / 1 800 комплектов / 30–50 минут и начало блока «Рассчитайте стоимость комплекта».*
+*На скриншоте: главная страница сайта при ширине 1280 px — меню, первый экран «Переобувка без очереди: запись на время», кнопки «Записаться на переобувку» и «Рассчитать стоимость», цифры «4 поста шиномонтажа», «1 800 комплектов на хранении», «30–50 минут на комплект», часы «08:00–22:00» и начало блока «Рассчитайте стоимость комплекта».*
 
 ![Страница «Запись и контакты» на телефоне, 375 px](../screens/lighthouse/contacts-375.png)
 
-*На скриншоте: страница «Запись и контакты» на телефоне (375 px) — шапка с бургер-меню, заголовок и выбор даты: выбрана дата 19 декабря (сб), далее сетка дат; форма записи ниже.*
+*На скриншоте: страница «Запись и контакты» на телефоне (375 px) — шапка с бургер-меню, заголовок, выбор даты (выбрано 19 декабря, сб) и времени (09:00), подпись «Вы выбрали: 19 декабря (суббота), 09:00», ниже — форма записи.*
 
 ![Мобильное меню, ширина 375 px](../screens/lighthouse/menu-375.png)
 
@@ -67,101 +69,101 @@ Instagram и Direct: Engagement rate ___ % и ___ %
 
 ![Страница «Спасибо! Заявка принята» с номером записи](../screens/utm/thanks.png)
 
-*На скриншоте: страница «Спасибо! Заявка принята»: номер записи REQ-165148BB-9F24-442F-8CFE-B7B120638DD0, имя «Приёмка ТЗ-21/2026», 19 декабря 2026, 09:00, кроссовер, R16–R17, кнопки «Добавить в календарь (.ics)» и «На главную», иконки соцсетей.*
+*На скриншоте: страница «Спасибо! Заявка принята»: номер записи `REQ-165148BB-9F24-442F-8CFE-B7B120638DD0`, имя «Приёмка ТЗ-21/2026», 19 декабря 2026, суббота, 09:00, кроссовер, R16–R17, кнопки «Добавить в календарь (.ics)» и «На главную», строка «Если нужно перенести запись, позвоните: +7 (900) 121-21-21» и иконки соцсетей.*
 
 ![Проверка U-01: UTM в адресе, скрытые поля формы и строки листа leads](../screens/utm/u01-check.png)
 
-*На скриншоте: карточка проверки строки U-01 — полная ссылка из реестра, подтверждение чтения UTM из адреса и скрытых полей формы (instagram / social / winter_tires_2026 / bio) и таблица строк листа leads: «Приёмка ТЗ-21/2026» — visited, «Тест U-05» — no_show, «Тест приёмника» и «Тест событий» — new.*
+*На скриншоте: карточка проверки строки U-01 (снята до замены Instagram на Pinterest, поэтому в заголовке «Instagram → index.html»): полная ссылка из реестра, подтверждение чтения UTM из адреса и скрытых полей формы (`instagram / social / winter_tires_2026 / bio`) и таблица строк листа `leads` — «Тест приёмника» — `new`, «Приёмка ТЗ-21/2026» — `visited`, «Тест U-05» — `no_show`, две строки «Тест событий» — `new`.*
 
 ### GA4: 20 событий — DebugView и перехват collect
 
 ![Сводка перехвата всех 20 событий: запросы collect, HTTP 204](../screens/ga4/collect/summary.png)
 
-*На скриншоте: сводная таблица перехвата всех 20 событий — название, тип (авто / своё) и пример параметров; каждый запрос к google-analytics.com/g/collect получил HTTP 204.*
+*На скриншоте: сводная таблица перехвата всех 20 событий — название, тип («Авто (Enhanced Measurement)», «Своё», «Ключевое, своё», «По выбору, своё») и пример параметров; в подписи указано, что запросы к `google-analytics.com/g/collect` получили HTTP 204.*
 
 Ключевые события:
 
 ![generate_lead — DebugView](../screens/ga4/generate_lead.png)
 
-*На скриншоте: GA4 DebugView, событие generate_lead; раскрыты параметры lead_rim_size = r16_17, lead_car_type = crossover, lead_source = instagram; справа — список основных событий за 30 минут.*
+*На скриншоте: GA4 DebugView, событие `generate_lead`: выделен параметр `lead_rim_size` со значением `r16_17`, ниже в списке — `lead_car_type` и `lead_source`; справа — блок «Основные события» за последние 30 минут.*
 
 ![contact_click — DebugView](../screens/ga4/contact_click.png)
 
-*На скриншоте: GA4 DebugView, событие contact_click с параметром contact_type (клик по телефону или e-mail).*
+*На скриншоте: GA4 DebugView, событие `contact_click`: выделен параметр `contact_type` со значением `email` (клик по e-mail).*
 
 ![messenger_click — DebugView](../screens/ga4/messenger_click.png)
 
-*На скриншоте: GA4 DebugView, событие messenger_click с параметром messenger = telegram (клик по кнопке мессенджера).*
+*На скриншоте: GA4 DebugView, событие `messenger_click`: выделен параметр `messenger` со значением `telegram` (клик по кнопке мессенджера).*
 
 Остальные события сайта (DebugView):
 
 ![page_view — Открытие страницы](../screens/ga4/page_view.png)
 
-*На скриншоте: GA4 DebugView, событие page_view: page_location с UTM-метками и page_title открытой страницы.*
+*На скриншоте: GA4 DebugView, событие `page_view`: выделен параметр `page_location` (значение свёрнуто), ниже — `page_title`.*
 
 ![scroll — Прокрутка до 90 %](../screens/ga4/scroll.png)
 
-*На скриншоте: GA4 DebugView, событие scroll с параметром percent_scrolled = 90 (прокрутка страницы до 90 %).*
+*На скриншоте: GA4 DebugView, событие `scroll`: выделен параметр `percent_scrolled` со значением `90` (прокрутка страницы до 90 %).*
 
 ![click — Клик по внешней ссылке](../screens/ga4/click.png)
 
-*На скриншоте: GA4 DebugView, событие click: клик по внешней ссылке, параметры link_url и outbound = true.*
+*На скриншоте: GA4 DebugView, событие `click`: выделен параметр `link_url` (значение свёрнуто), ниже — `outbound` (клик по внешней ссылке).*
 
 ![file_download — Скачивание PDF договора](../screens/ga4/file_download.png)
 
-*На скриншоте: GA4 DebugView, событие file_download: скачивание договора storage-contract.pdf (file_extension = pdf).*
+*На скриншоте: GA4 DebugView, событие `file_download`: выделен параметр `file_name` (значение `stora…`, договор `storage-contract.pdf`), выше — `file_extension` (скачивание PDF).*
 
 ![form_start — Начало заполнения формы](../screens/ga4/form_start.png)
 
-*На скриншоте: GA4 DebugView, событие form_start: первое взаимодействие с полем формы lead-form (form_id, first_field_name).*
+*На скриншоте: GA4 DebugView, событие `form_start`: выделен параметр `form_id` (значение `lead-f…`), выше — `first_field_name` (первое взаимодействие с полем формы).*
 
 ![form_submit — Отправка формы (после клиентской валидации)](../screens/ga4/form_submit.png)
 
-*На скриншоте: GA4 DebugView, событие form_submit: отправка формы lead-form после успешной клиентской валидации (form_id = lead-form).*
+*На скриншоте: GA4 DebugView, событие `form_submit`: выделен параметр `form_id` (значение `lead-f…`) — отправка формы `lead-form` после успешной клиентской валидации.*
 
 ![cta_click — Клик по кнопке записи](../screens/ga4/cta_click.png)
 
-*На скриншоте: GA4 DebugView, событие cta_click: клик по кнопке записи, параметры button_name и page_section (например tires_booking / tires).*
+*На скриншоте: GA4 DebugView, событие `cta_click`: выделен параметр `button_name` (значение `hero_…`), ниже — `page_section` (клик по кнопке записи).*
 
 ![service_view — Клик по карточке услуги](../screens/ga4/service_view.png)
 
-*На скриншоте: GA4 DebugView, событие service_view: клик по карточке услуги, service_name = tire_service.*
+*На скриншоте: GA4 DebugView, событие `service_view`: выделен параметр `service_name` (значение `tire_s…`) — клик по карточке услуги.*
 
 ![tire_calc — Расчёт в калькуляторе](../screens/ga4/tire_calc.png)
 
-*На скриншоте: GA4 DebugView, событие tire_calc: расчёт в калькуляторе, параметры rim_size, car_type и total_price.*
+*На скриншоте: GA4 DebugView, событие `tire_calc`: выделен параметр `total_price` со значением `2420`, в списке также `car_type` и `rim_size` (расчёт в калькуляторе).*
 
 ![storage_select — Выбор варианта хранения](../screens/ga4/storage_select.png)
 
-*На скриншоте: GA4 DebugView, событие storage_select: выбор варианта хранения, параметры storage_type и rim_group.*
+*На скриншоте: GA4 DebugView, событие `storage_select`: выделен параметр `storage_type` (значение `with_r…`), выше — `rim_group` (выбор варианта хранения).*
 
 ![slot_select — Выбор слота записи](../screens/ga4/slot_select.png)
 
-*На скриншоте: GA4 DebugView, событие slot_select: выбор слота записи, параметры slot_date, slot_time и weekday.*
+*На скриншоте: GA4 DebugView, событие `slot_select (2)`: выделен параметр `slot_time` со значением `09:00`, в списке также `slot_date` и `weekday` (выбор слота записи).*
 
 ![tread_check — Проверка глубины протектора](../screens/ga4/tread_check.png)
 
-*На скриншоте: GA4 DebugView, событие tread_check: проверка глубины протектора, параметры tread_mm и tread_result.*
+*На скриншоте: GA4 DebugView, событие `tread_check`: выделен параметр `tread_result` со значением `replace`, выше — `tread_mm` (проверка глубины протектора).*
 
 ![promo_copy — Копирование промокода WINTER10](../screens/ga4/promo_copy.png)
 
-*На скриншоте: GA4 DebugView, событие promo_copy: копирование промокода, promo_code = WINTER10.*
+*На скриншоте: GA4 DebugView, событие `promo_copy`: выделен параметр `promo_code` (значение `WINT…`, промокод `WINTER10`).*
 
 ![social_click — Клик по иконке соцсети](../screens/ga4/social_click.png)
 
-*На скриншоте: GA4 DebugView, событие social_click: клик по иконке соцсети в подвале или на thanks.html, параметры network и page_section.*
+*На скриншоте: GA4 DebugView, событие `social_click`: выделен параметр `network` (значение `instag…`), ниже — `page_section` (клик по иконке соцсети).*
 
 ![form_error — Ошибка формы или приёмника](../screens/ga4/form_error.png)
 
-*На скриншоте: GA4 DebugView, событие form_error: ошибка формы или приёмника, параметры field_name и error_type (required / format / server).*
+*На скриншоте: GA4 DebugView, событие `form_error`: выделен параметр `error_type` (значение `requir…`, ошибка обязательного поля), выше — `field_name`.*
 
 ![map_open — Клик по схеме проезда (по выбору)](../screens/ga4/map_open.png)
 
-*На скриншоте: GA4 DebugView, событие map_open: клик по схеме проезда, map_service = yandex.*
+*На скриншоте: GA4 DebugView, событие `map_open`: выделен параметр `map_service` со значением `yandex` (клик по схеме проезда).*
 
 ![faq_open — Раскрытие вопроса FAQ (по выбору)](../screens/ga4/faq_open.png)
 
-*На скриншоте: GA4 DebugView, событие faq_open: раскрытие вопроса FAQ на странице хранения, question_id = faq_1 … faq_5.*
+*На скриншоте: GA4 DebugView, событие `faq_open`: выделен параметр `question_id` со значением `faq_1` (раскрытие вопроса FAQ).*
 
 Карточки перехвата `collect` по каждому событию (включая отдельный снимок ошибки сервера `form_error-server.png`) лежат в `screens/ga4/collect/`.
 
@@ -175,7 +177,7 @@ Instagram и Direct: Engagement rate ___ % и ___ %
 
 ![Проверка перехода U-05 по короткой ссылке и заявка «Тест U-05»](../screens/utm/u05-vk-check.png)
 
-*На скриншоте: карточка проверки строки U-05 — адрес после клика по короткой ссылке из поста (tires.html с utm_source=vk, utm_medium=social, utm_campaign=winter_tires_2026, utm_content=post_01) и строка заявки «Тест U-05» в листе leads (статус new).*
+*На скриншоте: карточка проверки строки U-05 — адрес после клика по короткой ссылке из поста (`tires.html` с `utm_source=vk`, `utm_medium=social`, `utm_campaign=winter_tires_2026`, `utm_content=post_01`), подтверждение, что скрытые поля формы получили те же значения, и строка заявки «Тест U-05» в листе `leads` со статусом `new` (на момент снимка; позже статус изменён на `no_show`).*
 
 ![Пост U-06 в сообществе проекта](../screens/utm/vk-u06-post.png)
 
@@ -183,7 +185,7 @@ Instagram и Direct: Engagement rate ___ % и ___ %
 
 ![Проверка перехода U-06 по короткой ссылке](../screens/utm/u06-vk-check.png)
 
-*На скриншоте: карточка проверки U-06 — адрес после клика по короткой ссылке (tires.html?utm_source=vk&utm_medium=social&utm_campaign=winter_tires_2026&utm_content=auto_group); отмечено, что публикация в стороннем автосообществе невозможна.*
+*На скриншоте: карточка проверки U-06 — адрес после клика по короткой ссылке (`tires.html?utm_source=vk&utm_medium=social&utm_campaign=winter_tires_2026&utm_content=auto_group`), отметка о том, что публикация в стороннем автосообществе невозможна (размещено в сообществе проекта), и подтверждение сохранения всех меток строки U-06.*
 
 #### Pinterest — замена Instagram по п. 5.4 ТЗ
 
@@ -193,19 +195,19 @@ Instagram и Direct: Engagement rate ___ % и ___ %
 
 ![Проверка U-01: профиль → clck.ru/3XiTQY → index.html с UTM → заявка «Тест U-01»](../screens/utm/pinterest-u01-check.png)
 
-*На скриншоте: карточка проверки U-01 — профиль Pinterest → clck.ru/3XiTQY → index.html с UTM (pinterest / social / winter_tires_2026 / bio), скрытые поля формы и строка заявки «Тест U-01» в leads (статус new).*
+*На скриншоте: карточка проверки U-01 — профиль Pinterest → `clck.ru/3XiTQY` → `index.html` с UTM (`pinterest / social / winter_tires_2026 / bio`), скрытые поля формы и строка заявки «Тест U-01» в `leads` (статус `new`, слот 19.12.2026 09:00).*
 
 ![Проверка U-02: пин «Когда переобуваться» → winter-tips.html](../screens/utm/pin-u02-check.png)
 
-*На скриншоте: карточка проверки U-02 — пин «Когда переобуваться: правило +7 °C и проверка протектора», ссылка в пине и адрес после клика winter-tips.html с UTM (utm_content=pin_tread_01).*
+*На скриншоте: карточка проверки U-02 — креатив и заголовок пина «Когда переобуваться: правило +7 °C и проверка протектора», ссылка в пине и адрес после клика `winter-tips.html` с UTM (`utm_source=pinterest`, `utm_medium=social`, `utm_campaign=winter_tires_2026`, `utm_content=pin_tread_01`).*
 
 ![Проверка U-03: пин «Сезонное хранение шин» → storage.html](../screens/utm/pin-u03-check.png)
 
-*На скриншоте: карточка проверки U-03 — пин «Сезонное хранение шин: 3 000 ₽ за комплект R13–R17» → storage.html с UTM (utm_campaign=tire_storage_2026, utm_content=pin_storage_01).*
+*На скриншоте: карточка проверки U-03 — креатив и заголовок пина «Сезонное хранение шин: 3 000 ₽ за комплект R13–R17», адрес после клика `storage.html` с UTM (`utm_source=pinterest`, `utm_medium=social`, `utm_campaign=tire_storage_2026`, `utm_content=pin_storage_01`).*
 
 ![Проверка U-04: пин «Свободные слоты» → contacts.html](../screens/utm/pin-u04-check.png)
 
-*На скриншоте: карточка проверки U-04 — пин «Свободные слоты на шиномонтаж: запись онлайн в „КОЛЕСО 21“» → contacts.html с UTM (utm_content=pin_slots_01).*
+*На скриншоте: карточка проверки U-04 — креатив и заголовок пина «Свободные слоты на шиномонтаж: запись онлайн в „КОЛЕСО 21“», адрес после клика `contacts.html` с UTM (`utm_source=pinterest`, `utm_medium=social`, `utm_campaign=winter_tires_2026`, `utm_content=pin_slots_01`).*
 
 ### ManyChat — макет автоматизации (раздел 7 ТЗ)
 
@@ -213,7 +215,7 @@ Instagram и Direct: Engagement rate ___ % и ___ %
 
 ![Схема автоматизации IG · Winter Tires 2026 · Tread Reel — макет](../screens/instagram/mock-manychat-flow.png)
 
-*На макете: схема автоматизации ManyChat «IG · Winter Tires 2026 · Tread Reel» — триггер-комментарий к Reel, ключевые слова ШИНЫ и ХРАНЕНИЕ, 3 варианта публичного ответа, Direct с кнопками «Открыть памятку» (U-02) и «Хранение шин» (U-03), чек-лист проверки 7.2.*
+*На макете: схема автоматизации ManyChat «IG · Winter Tires 2026 · Tread Reel» — триггер-комментарий к Reel, ключевые слова «ШИНЫ» и «ХРАНЕНИЕ», 3 варианта публичного ответа, Direct с кнопками «Открыть памятку» (U-02) и «Хранение шин» (U-03), блок «Проверка 7.2 — не выполнялась» и пояснение, что это макет, а не скриншот ManyChat.*
 
 ![Обложка Reel «Проверка протектора монетой за 10 секунд» — макет](../screens/instagram/mock-reel-cover.png)
 
@@ -221,7 +223,7 @@ Instagram и Direct: Engagement rate ___ % и ___ %
 
 ![Пост-Reel с комментариями ШИНЫ / ХРАНЕНИЕ и ответом бота — макет](../screens/instagram/mock-instagram-post.png)
 
-*На макете: пост-Reel в Instagram с комментариями student_test «ШИНЫ» и «ХРАНЕНИЕ» и публичным ответом бота «Отправили памятку в личные сообщения 🚗».*
+*На макете: пост-Reel в аккаунте `koleso21_service` с комментариями `student_test` «ШИНЫ» (публичный ответ бота «Отправили памятку в личные сообщения 🚗») и «ХРАНЕНИЕ» (ветка отвечает отдельным сообщением в Direct) и поясняющая сноска.*
 
 ![Direct после ключевого слова ШИНЫ, кнопка «Открыть памятку» — макет](../screens/instagram/mock-direct-shiny.png)
 
