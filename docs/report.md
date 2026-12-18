@@ -2,7 +2,6 @@
 
 ## Аналитическая записка (шаблон — заполняется на этапе 5)
 
-Период: ___ — ___  
 1. Traffic acquisition: сеансов всего ___, из Instagram ___, по кампании winter_tires_2026 ___  
 Чем User acquisition отличается от Traffic acquisition на моих данных: ___  
 2. Landing page: главная страница входа из Instagram — ___ (___ сеансов)  
