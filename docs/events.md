@@ -53,7 +53,8 @@
 
 ## Проверка
 
-- 18.12.2026 все 20 событий перехвачены на живом сайте (перехват запросов к `google-analytics.com/g/collect`, ответ HTTP 204). Подтверждающие карточки — в `screens/ga4/<event>.png` и `screens/ga4/summary.png`.
-- Вход в веб-интерфейс GA4 DebugView из встроенного браузера недоступен (Google блокирует вход), поэтому снимки DebugView не сняты; отладочный режим `debug_mode: true` в итоговом коде отключён. Для проверки в DebugView откройте сайт в обычном браузере с расширением Google Analytics Debugger.
+- 18.12.2026 все 20 событий проверены в **GA4 DebugView** ресурса «КОЛЕСО 21 — сайт» (`admin/debugview/overview`): для каждого события снят скриншот с названием события, списком параметров и значением ключевого параметра. Файлы — `screens/ga4/<event>.png` (например, `screens/ga4/service_view.png`, `screens/ga4/tire_calc.png`, `screens/ga4/generate_lead.png`).
+- Дополнительно все 20 событий перехвачены на живом сайте как запросы к `google-analytics.com/g/collect` (ответ HTTP 204); карточки перехвата — в `screens/ga4/collect/<event>.png`, сводка — `screens/ga4/collect/summary.png`.
+- Отладочный режим (`debug_mode`) был включён только на время съёмки DebugView и удалён из итогового кода перед сдачей (в `index.html` и остальных страницах — `gtag('config', 'G-JJ572KR78W');` без `debug_mode`).
 - Автоматические события (`page_view`, `scroll`, `click`, `file_download`, `form_start`) собираются расширенной статистикой потока GA4. `form_submit` дополнительно отправляется из `js/form.js` после успешной валидации, так как форма отправляется через `fetch` с `event.preventDefault()` и Enhanced Measurement его не фиксирует.
 - `generate_lead` отправляется только после ответа приёмника `{"ok": true}`. При ошибке приёмника отправляется `form_error` с `error_type = "server"`.
